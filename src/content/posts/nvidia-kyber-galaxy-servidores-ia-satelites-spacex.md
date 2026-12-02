@@ -35,4 +35,4 @@ El diseño debe resolver problemas que no aparecen en un centro de datos convenc
 
 El proyecto traslada al espacio parte de la discusión sobre energía, refrigeración y capacidad de cómputo. La promesa técnica dependerá de la fiabilidad del hardware, la comunicación con tierra y la logística de lanzamiento, no solo de la potencia de las GPU. También existe un coste ambiental y científico por aumentar la población orbital, una cuestión que la propia cobertura recoge al mencionar preocupaciones de astrónomos sobre el brillo y la congestión de satélites.
 
-**Fuente:** [The Verge](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space).
+**Fuente:** [Nvidia Newsroom](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex).

@@ -34,4 +34,4 @@ La tecnología busca traducir señales cerebrales en comandos digitales. Entre l
 
 La autorización es un avance regulatorio, no una aprobación comercial ni una garantía de eficacia. El valor del estudio estará en la calidad de sus resultados y en la seguridad observada durante el seguimiento. Para la industria de interfaces cerebro-computadora, pasar de estudios iniciales a una evaluación pivotal puede elevar el estándar de evidencia, pero también hará más visibles los riesgos clínicos, la durabilidad del implante y la accesibilidad del tratamiento.
 
-**Fuente:** [Wired](https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/).
+**Fuente:** [Neuralink](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/).
