@@ -14,7 +14,7 @@ ogImage: "../../assets/images/openwrt-25-12-7-corrige-vulnerabilidad-critica-cov
 ---
 ![Imagen de referencia](../../assets/images/openwrt-25-12-7-corrige-vulnerabilidad-critica-cover.png)
 
-OpenWrt 25.12.7 incorpora una corrección de seguridad calificada como crítica. La noticia fue recogida por LWN.net y enlaza con el anuncio sobre la actualización de la distribución utilizada en routers y otros dispositivos de red.
+OpenWrt 25.12.7 incorpora una corrección de seguridad calificada como crítica. El aviso primario se publicó en la lista oficial de anuncios de OpenWrt; LWN.net también recogió la actualización. La distribución se utiliza en routers y otros dispositivos de red.
 
 ## Qué implica
 
@@ -26,7 +26,7 @@ La prioridad para quienes administran OpenWrt es comprobar si la versión instal
 
 - OpenWrt 25.12.7 fue publicado con una corrección de seguridad crítica, según la información enlazada.
 - LWN.net identificó la actualización como una respuesta a una vulnerabilidad crítica.
-- El registro de la noticia enlaza con el artículo de LWN.net como fuente accesible.
+- El aviso primario de OpenWrt está publicado en su lista oficial de anuncios y fue accesible durante la verificación.
 
 ## Análisis
 
@@ -34,4 +34,4 @@ La publicación recuerda que el inventario de versiones es una medida de segurid
 
 En despliegues grandes, la actualización debería acompañarse de copias de la configuración, una prueba sobre hardware representativo y una comprobación posterior de los servicios expuestos. La urgencia del aviso no elimina la necesidad de controlar el cambio.
 
-**Fuente:** [LWN.net](https://lwn.net/Articles/1115634/).
+**Fuente primaria:** [OpenWrt Announce](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html). **Cobertura:** [LWN.net](https://lwn.net/Articles/1115634/).
